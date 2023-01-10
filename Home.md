@@ -23,7 +23,7 @@ The dataset creator is a simple lean and performant utility to load data to the 
 The general steps for dataset-creator are :
 
 1. Prepare your data in a CSV format. Create a metadata json schema file to describe the structure of the data. One way to do confirm that  that the data is in a correct format is to load a sample of it via the CRAM Create dataset UI and download the meta schema file. You can then amend that meta file manually as you see fit for example to define a field as Multivalue.
-2. Create a connected app see [help](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm) and use the consumer key and consumer id for oauth authentication.
+2. Create a connected app see [help](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm) and use the consumer key and consumer id for oauth authentication.
 3. Initially prepare and configure the upload by inserting a row into the InsightsExternalData with the name of the dataset, the metadata schema json,  the data format and the update operation. This returns a parent ID to pass to the InsightsExternalDataParts.
 4. The CSV data is either compressed, or if already in gzip used as is, and then  split into 32Mb parts if the data file is greater than 32Mb. 
 5. The data files are identified by their part number and file name and added to a blocking queue by a producer thread. There are three data part  loader threads that consume the queue. The  parts are loaded into the InsightsExternalDataParts object maintaining their sequence and relationship to the parent ID.

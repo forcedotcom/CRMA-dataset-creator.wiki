@@ -11,7 +11,7 @@ The InsightsExternalData object is used as a control object to configure the met
 ![Copy of Campfire Loading Data into EA (1)](https://user-images.githubusercontent.com/57155781/177154589-563bc4be-47bb-4f8d-aa07-ce7c84e59355.png)
 
 
-The External Data API objects are described more fully here:[External Data API Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.238.0.bi_dev_guide_ext_data.meta/bi_dev_guide_ext_data/bi_ext_data_overview.htm). The data format for the CSV file can be found here: [External Data API Format Guide](https://resources.docs.salesforce.com/sfdc/pdf/bi_dev_guide_ext_data_format.pdf)
+The External Data API objects are described more fully here:[External Data API Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.238.0.bi_dev_guide_ext_data.meta/bi_dev_guide_ext_data/bi_ext_data_overview.htm). The data format for the CSV file can be found here: [External Data API Format Guide](https://resources.docs.salesforce.com/242/latest/en-us/sfdc/pdf/bi_dev_guide_ext_data_format.pdf)
 
 *Approaches to load data into the External Data API Objects*
 
